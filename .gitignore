@@ -1,0 +1,34 @@
+# Зависимости (Node.js / pnpm)
+node_modules/
+.pnpm-store/
+
+# Скомпилированные файлы TypeScript и сборка фронта
+dist/
+build/
+*.tsbuildinfo
+
+# Переменные окружения и секреты (в GitLab кладем только .env.example)
+.env
+.env.local
+.env.*.local
+
+# Локальные данные Docker / MinIO / БД (если монтируются в папку проекта)
+pg_data/
+minio_data/
+drizzle/
+
+# Логи и отладочные файлы
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Системные файлы ОС и IDE
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo

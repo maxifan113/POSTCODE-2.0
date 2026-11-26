@@ -1,0 +1,11 @@
+{
+  "name": "post-energy-efficiency",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm -r build",
+    "db:push": "pnpm --filter backend db:push",
+    "db:seed": "pnpm --filter backend db:seed"
+  },
+  "packageManager": "pnpm@9.12.0"
+}
